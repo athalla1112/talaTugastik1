@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AutoLux — Pembiayaan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Sidebar Navigation -->
+  <nav class="sidebar">
+    <h2 class="logo">AutoLux</h2>
+    <ul class="main-nav">
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="models.html">Model</a></li>
+      <li><a href="financing.html" class="active">Pembiayaan</a></li>
+      <li><a href="services.html">Layanan</a></li>
+      <li><a href="about.html">Tentang</a></li>
+      <li><a href="contact.html">Kontak</a></li>
+      <li><a href="owner.html">Pemilik</a></li>
+    </ul>
+    <div class="nav-foot"><p>Premium Dealer</p></div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="content">
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+      <a href="index.html">Beranda</a> / <span>Pembiayaan</span>
+    </div>
+
+    <!-- Page Header -->
+    <header class="page-header">
+      <h1>Pembiayaan Mobil di AutoLux</h1>
+      <p class="lead">
+        Kami menyediakan berbagai opsi pembiayaan fleksibel agar Anda bisa memiliki mobil impian tanpa beban. 
+        Dengan dukungan bank dan leasing terpercaya, AutoLux memastikan proses pembiayaan berjalan transparan, cepat, dan aman.
+      </p>
+    </header>
+
+    <!-- Sub Table of Contents (TOC) -->
+    <aside class="sub-toc">
+      <h3>Ikhtisar halaman</h3>
+      <ul>
+        <li><a href="#sec-1">Kenapa AutoLux Financing</a></li>
+        <li><a href="#sec-2">Pilihan Skema Pembiayaan</a></li>
+        <li><a href="#sec-3">Simulasi & Rekomendasi</a></li>
+        <li><a href="#sec-4">Proses Pengajuan</a></li>
+        <li><a href="#sec-form">Formulir Kredit</a></li>
+        <li><a href="#sec-5">FAQ & Tips</a></li>
+      </ul>
+    </aside>
+
+    <!-- Long-form Sections -->
+    <section id="sec-1" class="section">
+      <h2>Kenapa AutoLux Financing</h2>
+      <p>
+        AutoLux bekerja sama dengan bank dan leasing terpercaya untuk memberikan bunga kompetitif dan tenor fleksibel. 
+        Kami percaya membeli mobil harus menjadi pengalaman menyenangkan, bukan penuh tekanan.
+      </p>
+      <blockquote>Tip: Dengan pembiayaan AutoLux, Anda bisa menyesuaikan cicilan sesuai kebutuhan keluarga.</blockquote>
+      <a class="cta" href="#sec-2">Lanjut ke Skema Pembiayaan</a>
+    </section>
+
+    <section id="sec-2" class="section alt">
+      <h2>Pilihan Skema Pembiayaan</h2>
+      <p>Kami menawarkan beberapa opsi agar sesuai dengan profil Anda:</p>
+      <ul class="bullet">
+        <li><strong>Kredit Mobil:</strong> DP mulai 20%, tenor hingga 5 tahun.</li>
+        <li><strong>Leasing:</strong> Cocok untuk perusahaan atau profesional yang ingin fleksibilitas.</li>
+        <li><strong>Tunai:</strong> Harga spesial dan bonus servis gratis 1 tahun.</li>
+      </ul>
+      <a class="cta" href="#sec-3">Lanjut ke Simulasi</a>
+    </section>
+
+    <section id="sec-3" class="section">
+      <h2>Simulasi & Rekomendasi</h2>
+      <p>Contoh: Mobil SUV Rp 750.000.000 dengan DP 25% → cicilan Rp 9.800.000/bulan selama 5 tahun.</p>
+      <p>Kami bantu Anda memilih skema terbaik sesuai budget dan gaya hidup.</p>
+      <a class="cta" href="#sec-4">Lanjut ke Proses Pengajuan</a>
+    </section>
+
+    <section id="sec-4" class="section alt">
+      <h2>Proses Pengajuan</h2>
+      <ol class="steps">
+        <li><strong>Langkah 1:</strong> Pilih mobil dan tentukan skema pembiayaan.</li>
+        <li><strong>Langkah 2:</strong> Lengkapi dokumen (KTP, slip gaji, NPWP).</li>
+        <li><strong>Langkah 3:</strong> Tunggu persetujuan bank/leasing, biasanya 1–3 hari kerja.</li>
+      </ol>
+      <a class="cta" href="#sec-form">Isi Formulir Kredit</a>
+    </section>
+
+    <!-- Formulir Pengajuan Kredit -->
+    <section id="sec-form" class="section">
+      <h2>Formulir Pengajuan Kredit</h2>
+      <p>
+        Isi data berikut untuk memulai proses pengajuan kredit mobil Anda. Tim AutoLux akan segera menghubungi Anda 
+        untuk verifikasi dan konsultasi lebih lanjut.
+      </p>
+      
+      <form class="credit-form">
+        <label for="nama">Nama Lengkap</label>
+        <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="Masukkan email Anda" required>
+
+        <label for="telepon">Nomor Telepon</label>
+        <input type="tel" id="telepon" name="telepon" placeholder="Masukkan nomor telepon Anda" required>
+
+        <label for="mobil">Model Mobil</label>
+        <select id="mobil" name="mobil" required>
+          <option value="">-- Pilih Model --</option>
+          <option value="sedan">Sedan Elegan</option>
+          <option value="suv">SUV Sport</option>
+          <option value="ev">Mobil Listrik</option>
+        </select>
+
+        <label for="dp">Down Payment (DP)</label>
+        <input type="number" id="dp" name="dp" placeholder="Masukkan DP (Rp)" required>
+
+        <label for="tenor">Tenor</label>
+        <select id="tenor" name="tenor" required>
+          <option value="">-- Pilih Tenor --</option>
+          <option value="12">12 Bulan</option>
+          <option value="24">24 Bulan</option>
+          <option value="36">36 Bulan</option>
+          <option value="48">48 Bulan</option>
+          <option value="60">60 Bulan</option>
+        </select>
+
+        <button type="submit" class="cta">Ajukan Kredit</button>
+      </form>
+    </section>
+
+    <section id="sec-5" class="section">
+      <h2>FAQ & Tips</h2>
+      <p><strong>Apakah bisa DP kecil?</strong> Ya, mulai dari 20% dengan syarat tertentu.</p>
+      <p><strong>Apakah ada promo?</strong> Promo cicilan ringan tersedia di bulan tertentu, cek dengan tim AutoLux.</p>
+      <p><strong>Tips:</strong> Siapkan dokumen lengkap agar proses lebih cepat.</p>
+    </section>
+
+    <!-- Page Navigation -->
+    <nav class="page-nav">
+      <a href="models.html" class="prev">← Model</a>
+      <a href="services.html" class="next">Layanan →</a>
+    </nav>
+
+    <!-- Footer -->
+    <footer class="page-footer">
+      <p>© 2025 AutoLux — Elegan & Terpercaya. Dibuat bersama GPT 5.0</p>
+    </footer>
+  </main>
+</body>
+</html>
